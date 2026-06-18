@@ -1,0 +1,322 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+
+h1{
+    margin-top: 27px;
+    font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.heading1{
+    position: relative;
+    top: 10px;
+    left: 35pc;
+}
+
+.heading2{
+    position: relative;
+    bottom: 10px;
+    left: 40pc;
+}
+
+.heading3{
+    position: relative;
+    bottom: 25px;
+    left: 40pc;
+}
+
+.para1{
+    font-size: 20px;
+    letter-spacing: 1px;
+    position: relative;
+    bottom: 10px;
+    right: 32pc;
+}
+
+.para2{
+    font-size: 20px;
+    letter-spacing: 1px;
+    position: relative;
+    right: 37pc;
+    bottom: 5px;
+    
+}
+
+.para3{
+    font-size: 20px;
+    letter-spacing: 1px;
+    position: relative;
+    right: 37pc;
+    bottom: 20px;
+    
+}
+
+.about---section{
+    flex-direction: row;
+}
+
+.About{
+    /* flex-direction: row; */
+    background-color: black;
+    height: 120px;
+    width: 386px;
+    padding: 0px 23px;
+    position: relative;
+    right: 60pc;
+    bottom: 30px;    
+}
+
+.AboutUs1{
+    color: antiquewhite;
+    position: relative;
+    left: 8pc;
+    font-size: 40px;
+    top: 10px;
+}
+
+.AboutUs2{
+    color: antiquewhite;
+    position: relative;
+    bottom: 10px;
+}
+
+.About---div2{
+     background-color: #0796d6;
+    height: 120px;
+    width: 386px;
+    position: relative;
+    bottom: 11pc;
+    right: 33pc;
+}
+
+.AboutUs3{
+    color: antiquewhite;
+    position: relative;
+   left: 8pc;
+    font-size: 40px;
+    top: 10px;   
+}
+
+.AboutUs4{
+     color: antiquewhite;
+    position: relative;
+    bottom: 10px;
+    left: 60px;
+}
+
+.About---div3{
+  background-color: #f5f5f5;
+    height: 120px;
+    width: 386px;
+    position: relative;
+    bottom: 20pc;
+    right: 9pc;
+}
+
+.AboutUs5{
+    color: black;
+    position: relative;
+   left: 8pc;
+    font-size: 40px;
+    top: 10px;  
+}
+
+.AboutUs6{
+     color: black;
+    position: relative;
+    bottom: 10px;
+    left: 8pc;
+}
+
+
+.footer {
+    margin-top: 15pc;
+    height: 870px;
+    width: 100%;
+    background-color: #0796d6;
+    color: white;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    /* flex-wrap: wrap; */
+    gap: 50px;
+}
+
+.footer-box h3 {
+    margin-top: 50px;
+    color: black;
+    margin-bottom: 30px;
+    font-size: 20px;
+    margin-left: 20px;
+
+}
+
+.footer---list {
+    flex-direction: column;
+    /* font-size: 10px; */
+    line-height: 5%;
+    letter-spacing: 2px;
+}
+
+.footer-list {
+    margin-right: 70px;
+    flex-direction: column;
+}
+
+.footer-box ul {
+    list-style: none;
+    font-size: 12px;
+}
+
+.footer-box ul li {
+    line-height: 10%;
+}
+
+.footer-box ul li a {
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 20px;
+    color: white;
+}
+
+
+.follow-btn {
+    border: 1px solid white;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    margin-top: 30px;
+    margin-left: 15px;
+    font-size: 15px;
+    padding: 5px 70px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 40px;
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+}
+
+.icons {
+    font-weight: 200px;
+    margin-bottom: 20px;
+}
+
+
+.social-icon:hover {
+    transform: translateY(-5px);
+}
+
+.about---image {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-top: 25px;
+    border-radius: 50%;
+    margin-left: 10pc;
+}
+
+.usa--paragraph{
+     margin-left: 80px;
+     margin-top: 30px;
+     line-height: 3px;
+}
+
+.uk--paragraph{
+    margin-left: 20px;
+}
+
+.canada--paragraph{
+    margin-left: 8pc;
+}
+
+.img1,h5 {
+    position: relative;
+    top: 10px;
+    left: 12pc;
+
+}
+
+.img3{
+    position: relative;
+    /* left: 15pc; */
+}
+
+.Footer-line {
+    background-color: #f7f7f7;
+    height: 2px;
+    margin-top: 7pc;
+}
+
+.Footer--Copyright {
+    color: #f7f7f7;
+    margin-left: 15pc;
+    font-size: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .industries {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .industries {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

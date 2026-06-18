@@ -1,0 +1,298 @@
+.portfalio-h1 {
+    color: #000000;
+    font-size: 40px;
+}
+
+.portfalio-p {
+    color: #000000;
+    font-size: 15px;
+    display: block;
+    margin-left: 30px;
+    letter-spacing: 1px;
+}
+
+.portfalio1--container {
+    /* background-color: #e7e4e4; */
+    display: flex;
+    height: 40pc;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.portfalio1 {
+    color: #0796d6;
+    position: relative;
+    left: 4pc;
+    top: 2pc;
+}
+
+.portfalio2 {
+    color: #0796d6;
+}
+
+.blue {
+    color: #0796d6;
+
+}
+
+svg {
+    color: #0796d6;
+}
+
+.blue-web {
+    font-size: 17px;
+    font-weight: 200;
+    margin-left: 30px;
+}
+
+.webdevelopment--aws-icon {
+    display: flex;
+    gap: 50px;
+    margin-left: 3pc;
+}
+
+.Portfolio1--image {
+    position: relative;
+    left: 45pc;
+    bottom: 21pc;
+}
+
+
+.led--2 {
+    /* background-color: #e7e4e4; */
+    display: flex;
+    height: 40pc;
+    width: 100%;
+    /* margin-left: 30px; */
+}
+
+.Portfolio2--image--2 {
+    position: relative;
+    left: 10pc;
+    bottom: 10px;
+}
+
+.portfalio--3 {
+    margin-left: 30pc;
+    margin-bottom: 10pc;
+
+}
+
+.portfalio3 {
+    color: #0796d6;
+    position: relative;
+    left: 8pc;
+    top: 35pc;
+}
+
+.sec--para {
+    color: #0796d6;
+}
+
+
+.portfalio3--container {
+    display: flex;
+    /* margin-top: 30px; */
+}
+
+.Portfolio2--image {
+    margin-right: 50pc;
+}
+
+
+.portfalio-led {
+    border-radius: 0px;
+}
+
+.Portfolio4--image--4 {
+    margin-top: 15pc;
+    margin-left: 10pc;
+}
+
+.portfalio--4 {
+    margin-left: 25pc;
+    margin-top: 15pc;
+}
+
+
+.footer-services {
+    height: 930px;
+    width: 100%;
+    background-color: #0796d6;
+    color: white;
+    margin-top: 55pc;
+    padding: 60px 10%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.footer-box h3 {
+    color: black;
+    margin-bottom: 35px;
+    margin-top: 10px;
+    font-size: 20px;
+    margin-left: 18px;
+
+}
+
+.footer-list {
+    flex-direction: column;
+    font-size: 10px;
+    /* line-height: 30px; */
+}
+
+.footer-list3 {
+    margin-right: 70px;
+    flex-direction: column;
+}
+
+.footer-box ul {
+    list-style: none;
+    font-size: 12px;
+    /* line-height: 20px; */
+}
+
+.footer-box ul li {
+    line-height: 10%;
+    font-size: 12px;
+}
+
+.footer-box ul li a {
+    text-decoration: none;
+    /* line-height: 5px; */
+    color: white;
+    /* transition: 0.3s; */
+}
+
+
+.follow-btn {
+    border: 1px solid white;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    margin-top: 30px;
+    font-size: 15px;
+    padding: 5px 65px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 40px;
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.icons {
+    font-weight: 200px;
+    margin-bottom: 20px;
+}
+
+.social-icon:hover {
+    transition: 2s;
+    transform: scale(1.2);
+    width: 50px;
+    height: 50px;
+
+}
+
+/* .social-icons:hover {
+    transform: translateY(-5px);
+} */
+
+.services--img {
+    height: 100px;
+    width: 100px;
+    margin-top: 25px;
+    border-radius: 50%;
+}
+
+h4 {
+    margin-left: 25px;
+}
+
+.img1 {
+    position: relative;
+    top: 4pc;
+    left: 30px;
+}
+
+.img2 {
+    position: relative;
+    top: 4pc;
+    left: 11pc;
+}
+
+.img3 {
+    position: relative;
+    top: 4pc;
+    left: 20pc;
+
+}
+
+.Footer-line {
+    background-color: #f7f7f7;
+    height: 2px;
+    margin-top: 7pc;
+}
+
+.Footer--Copyright {
+    color: #f7f7f7;
+    margin-left: 33%;
+    font-size: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+.Blue---Footer {
+    background-color: #0796d6;
+    height: 800px;
+    width: 100%;
+    margin-top: 52pc;
+}
+
+.Names---Containers {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.Company---things, h3{
+    color: black;
+    margin-bottom: 35px;
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.left---div1{
+     flex-direction: column;
+    font-size: 10px;
+} */
